@@ -29,8 +29,8 @@ Overall score: **3.7 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (2/10) — Found 2/7 approved changesets -- score normalized to 2
 - **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
+- **Code-Review** (2/10) — Found 2/7 approved changesets -- score normalized to 2
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## Source
@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 14,365 · **Forks**: 1,638 · **Open issues**: 321 · **Contributors**: 27
+- **Stars**: 14,371 · **Forks**: 1,638 · **Open issues**: 321 · **Contributors**: 27
 
 ## Totals (cumulative)
 
-- **Releases**: 13 · **Merged PRs**: 197 · **Open PRs**: 12 · **Closed issues**: 307 · **Open issues**: 14 · **Commits**: 607
+- **Releases**: 13 · **Merged PRs**: 197 · **Open PRs**: 13 · **Closed issues**: 307 · **Open issues**: 14 · **Commits**: 607
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 1 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-01 | 0 | 4 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-01 | 0 | 4 | 2 | 0 | 1 | 0 |
-| last180d | 2026-06-03 | 0 | 12 | 5 | 1 | 1 | 0 |
-| 360d | 2025-12-05 | 0 | 25 | 11 | 5 | 1 | 2 |
-| last720d | 2024-12-10 | 4 | 63 | 12 | 32 | 2 | 111 |
+| 30d | 2026-11-01 | 0 | 1 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-02 | 0 | 4 | 2 | 0 | 0 | 0 |
+| 90d | 2026-09-02 | 0 | 4 | 3 | 0 | 1 | 0 |
+| last180d | 2026-06-04 | 0 | 12 | 6 | 1 | 1 | 0 |
+| 360d | 2025-12-06 | 0 | 25 | 12 | 5 | 1 | 2 |
+| last720d | 2024-12-11 | 4 | 63 | 13 | 31 | 2 | 111 |
 
 ## Release assets
 
@@ -77,24 +77,6 @@ Lowest-scoring checks:
 | [gobuster_Windows_i386.zip](https://github.com/OJ/gobuster/releases/download/v3.8.2/gobuster_Windows_i386.zip) | 3.7 MiB | `native/win/x64` |
 | [gobuster_Windows_x86_64.zip](https://github.com/OJ/gobuster/releases/download/v3.8.2/gobuster_Windows_x86_64.zip) | 3.8 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **64** distros on [repology.org](https://repology.org/project/gobuster). **34** are ✅ on the latest upstream release, **26** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `3.8.2` | ✅ latest |
-| Debian 14 | `3.8.2` | ✅ latest |
-| Debian 13 | `3.6.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `3.8.2` | ✅ latest |
-| Ubuntu 24.04 LTS | `3.6.0` | ⚠️ outdated |
-| Arch | `3.8.2` | ✅ latest |
-| Homebrew | `3.8.2` | ✅ latest |
-| Fedora rawhide | `3.8.2` | ✅ latest |
-| Nix unstable | `3.8.2` | ✅ latest |
-| Void | `3.8.2` | ✅ latest |
-| Alpine edge | `3.8.2` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for gobuster lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `gobuster` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -104,4 +86,4 @@ Install metadata for gobuster lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:50:37Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:46:23Z._
