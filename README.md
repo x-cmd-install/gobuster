@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 14,457 · **Forks**: 1,649 · **Open issues**: 321 · **Contributors**: 27
+- **Stars**: 14,461 · **Forks**: 1,650 · **Open issues**: 321 · **Contributors**: 27
 
 ## Totals (cumulative)
 
-- **Releases**: 13 · **Merged PRs**: 197 · **Open PRs**: 16 · **Closed issues**: 307 · **Open issues**: 14 · **Commits**: 607
+- **Releases**: 13 · **Merged PRs**: 197 · **Open PRs**: 17 · **Closed issues**: 307 · **Open issues**: 14 · **Commits**: 607
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last60d | 2026-10-30 | 0 | 1 | 3 | 0 | 0 | 0 |
-| 90d | 2026-09-30 | 0 | 4 | 4 | 0 | 0 | 0 |
-| last180d | 2026-07-02 | 0 | 9 | 9 | 1 | 1 | 0 |
-| 360d | 2026-01-03 | 0 | 24 | 12 | 5 | 1 | 1 |
-| last720d | 2025-01-08 | 4 | 62 | 16 | 31 | 2 | 109 |
+| 30d | 2026-11-30 | 0 | 0 | 4 | 0 | 0 | 0 |
+| last60d | 2026-10-31 | 0 | 1 | 4 | 0 | 0 | 0 |
+| 90d | 2026-10-01 | 0 | 4 | 5 | 0 | 0 | 0 |
+| last180d | 2026-07-03 | 0 | 9 | 10 | 1 | 1 | 0 |
+| 360d | 2026-01-04 | 0 | 24 | 13 | 4 | 1 | 1 |
+| last720d | 2025-01-09 | 4 | 62 | 17 | 31 | 2 | 109 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for gobuster lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:25:24Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:50:12Z._
