@@ -1,14 +1,31 @@
-- repo: manjaro_stable
-  subrepo: extra
+- repo: raspbian_testing
+  subrepo: main
   srcname: gobuster
-  binname: gobuster
+  binnames:
+    - gobuster
   visiblename: gobuster
   version: 3.8.2
   origversion: 3.8.2-1
   status: newest
-  summary: Directory/File, DNS and VHost busting tool written in Go
-  licenses:
-    - Apache-2.0
+  maintainers:
+    - team+pkg-security@tracker.debian.org
+    - andrade@debian.org
+  categories:
+    - misc
+- repo: ubuntu_24_04
+  subrepo: noble/universe
+  srcname: gobuster
+  binnames:
+    - gobuster
+  visiblename: gobuster
+  version: 3.6.0
+  origversion: 3.6.0-1
+  status: outdated
+  maintainers:
+    - team+pkg-security@tracker.debian.org
+    - andrade@debian.org
+  categories:
+    - universe/misc
 - repo: alpine_edge
   subrepo: testing
   srcname: gobuster
@@ -97,6 +114,20 @@
   version: 3.6.0
   origversion: 3.6.0-1
   status: outdated
+  maintainers:
+    - team+pkg-security@tracker.debian.org
+    - andrade@debian.org
+  categories:
+    - misc
+- repo: debian_14
+  subrepo: forky/main
+  srcname: gobuster
+  binnames:
+    - gobuster
+  visiblename: gobuster
+  version: 3.8.2
+  origversion: 3.8.2-1
+  status: newest
   maintainers:
     - team+pkg-security@tracker.debian.org
     - andrade@debian.org
@@ -222,22 +253,6 @@
   categories:
     - Unspecified
 - repo: fedora_42
-  subrepo: updates
-  srcname: gobuster
-  binnames:
-    - gobuster
-    - gobuster-debuginfo
-    - gobuster-debugsource
-  visiblename: gobuster
-  version: 3.8.2
-  origversion: 3.8.2-2.fc42
-  status: newest
-  summary: Directory/File, DNS and VHost busting tool written in Go
-  licenses:
-    - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND MIT
-  categories:
-    - Unspecified
-- repo: fedora_42
   subrepo: release
   srcname: gobuster
   binnames:
@@ -252,6 +267,22 @@
   summary: Directory/File, DNS and VHost busting tool written in Go
   licenses:
     - Apache-2.0
+  categories:
+    - Unspecified
+- repo: fedora_42
+  subrepo: updates
+  srcname: gobuster
+  binnames:
+    - gobuster
+    - gobuster-debuginfo
+    - gobuster-debugsource
+  visiblename: gobuster
+  version: 3.8.2
+  origversion: 3.8.2-2.fc42
+  status: newest
+  summary: Directory/File, DNS and VHost busting tool written in Go
+  licenses:
+    - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND MIT
   categories:
     - Unspecified
 - repo: fedora_43
@@ -286,6 +317,18 @@
     - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND MIT
   categories:
     - Unspecified
+- repo: nix_stable_25_11
+  srcname: gobuster
+  visiblename: gobuster
+  version: 3.8.2
+  origversion: null
+  status: newest
+  summary: Tool used to brute-force URIs, DNS subdomains, Virtual Host names on target web servers
+  maintainers:
+    - mail@fabian-affolter.ch
+    - xav.maso@gmail.com
+  licenses:
+    - Apache-2.0
 - repo: fedora_45
   subrepo: release
   srcname: gobuster
@@ -393,6 +436,39 @@
     - Apache-2
   categories:
     - www
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: gobuster
+  binname: gobuster
+  visiblename: gobuster
+  version: 3.8.2
+  origversion: 3.8.2-1
+  status: newest
+  summary: Directory/File, DNS and VHost busting tool written in Go
+  licenses:
+    - Apache-2.0
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: gobuster
+  binname: gobuster
+  visiblename: gobuster
+  version: 3.8.2
+  origversion: 3.8.2-1
+  status: newest
+  summary: Directory/File, DNS and VHost busting tool written in Go
+  licenses:
+    - Apache-2.0
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: gobuster
+  binname: gobuster
+  visiblename: gobuster
+  version: 3.8.2
+  origversion: 3.8.2-1
+  status: newest
+  summary: Directory/File, DNS and VHost busting tool written in Go
+  licenses:
+    - Apache-2.0
 - repo: nix_stable_24_05
   srcname: gobuster
   visiblename: gobuster
@@ -429,18 +505,6 @@
     - xav.maso@gmail.com
   licenses:
     - Apache-2.0
-- repo: nix_stable_25_11
-  srcname: gobuster
-  visiblename: gobuster
-  version: 3.8.2
-  origversion: null
-  status: newest
-  summary: Tool used to brute-force URIs, DNS subdomains, Virtual Host names on target web servers
-  maintainers:
-    - mail@fabian-affolter.ch
-    - xav.maso@gmail.com
-  licenses:
-    - Apache-2.0
 - repo: nix_stable_26_05
   srcname: gobuster
   visiblename: gobuster
@@ -465,19 +529,6 @@
     - xav.maso@gmail.com
   licenses:
     - Apache-2.0
-- repo: ubuntu_22_04
-  subrepo: jammy/universe
-  srcname: gobuster
-  binnames:
-    - gobuster
-  visiblename: gobuster
-  version: 2.0.1
-  origversion: 2.0.1-1build2
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - universe/misc
 - repo: nix_unstable
   srcname: gobuster
   visiblename: gobuster
@@ -636,20 +687,6 @@
     - andrade@debian.org
   categories:
     - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: gobuster
-  binnames:
-    - gobuster
-  visiblename: gobuster
-  version: 3.8.2
-  origversion: 3.8.2-1
-  status: newest
-  maintainers:
-    - team+pkg-security@tracker.debian.org
-    - andrade@debian.org
-  categories:
-    - misc
 - repo: scoop
   subrepo: main
   binname: gobuster
@@ -659,6 +696,42 @@
   status: newest
   licenses:
     - Apache-2.0
+- repo: slackbuilds
+  srcname: network/gobuster
+  visiblename: network/gobuster
+  version: 3.8.2
+  origversion: null
+  status: newest
+  maintainers:
+    - danix@danix.xyz
+  categories:
+    - network
+- repo: ubuntu_20_04
+  subrepo: focal/universe
+  srcname: gobuster
+  binnames:
+    - gobuster
+  visiblename: gobuster
+  version: 2.0.1
+  origversion: 2.0.1-1
+  status: outdated
+  maintainers:
+    - mirar@chaosmail.org
+  categories:
+    - universe/misc
+- repo: ubuntu_22_04
+  subrepo: jammy/universe
+  srcname: gobuster
+  binnames:
+    - gobuster
+  visiblename: gobuster
+  version: 2.0.1
+  origversion: 2.0.1-1build2
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - universe/misc
 - repo: ubuntu_24_04
   subrepo: noble-updates/universe
   srcname: gobuster
@@ -670,20 +743,6 @@
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
-    - andrade@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_24_04
-  subrepo: noble/universe
-  srcname: gobuster
-  binnames:
-    - gobuster
-  visiblename: gobuster
-  version: 3.6.0
-  origversion: 3.6.0-1
-  status: outdated
-  maintainers:
-    - team+pkg-security@tracker.debian.org
     - andrade@debian.org
   categories:
     - universe/misc
@@ -782,62 +841,3 @@
     - abenson+void@gmail.com
   licenses:
     - Apache-2.0
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: gobuster
-  binname: gobuster
-  visiblename: gobuster
-  version: 3.8.2
-  origversion: 3.8.2-1
-  status: newest
-  summary: Directory/File, DNS and VHost busting tool written in Go
-  licenses:
-    - Apache-2.0
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: gobuster
-  binname: gobuster
-  visiblename: gobuster
-  version: 3.8.2
-  origversion: 3.8.2-1
-  status: newest
-  summary: Directory/File, DNS and VHost busting tool written in Go
-  licenses:
-    - Apache-2.0
-- repo: slackbuilds
-  srcname: network/gobuster
-  visiblename: network/gobuster
-  version: 3.8.2
-  origversion: null
-  status: newest
-  maintainers:
-    - danix@danix.xyz
-  categories:
-    - network
-- repo: ubuntu_20_04
-  subrepo: focal/universe
-  srcname: gobuster
-  binnames:
-    - gobuster
-  visiblename: gobuster
-  version: 2.0.1
-  origversion: 2.0.1-1
-  status: outdated
-  maintainers:
-    - mirar@chaosmail.org
-  categories:
-    - universe/misc
-- repo: debian_14
-  subrepo: forky/main
-  srcname: gobuster
-  binnames:
-    - gobuster
-  visiblename: gobuster
-  version: 3.8.2
-  origversion: 3.8.2-1
-  status: newest
-  maintainers:
-    - team+pkg-security@tracker.debian.org
-    - andrade@debian.org
-  categories:
-    - misc
